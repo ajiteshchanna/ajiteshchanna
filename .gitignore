@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Original portrait photographs stay local
+profile/avatar.*
+profile/assets/avatar.*
+
+# Credentials and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/settings.local.json
+
+# Temporary and OS files
+tmp/
+.tmp/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Temporary design-system demo output
+profile/cards/demo-*.svg

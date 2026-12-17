@@ -1,0 +1,179 @@
+{
+  "animation": {
+    "loopSeconds": 12
+  },
+  "portrait": {
+    "crop": { "left": 332, "top": 28, "size": 292 },
+    "threshold": 236,
+    "sharpen": 1.5,
+    "detail": 0.5,
+    "clip": 0.02,
+    "gamma": 1.25,
+    "equalize": 0.2
+  },
+  "identity": {
+    "username": "ajiteshchanna",
+    "fullName": "Ajitesh Channa",
+    "headerName": "AJITESH",
+    "role": "AI Engineer · Creative Technologist · Storyteller",
+    "location": "India",
+    "locationProvisional": true,
+    "education": "B.Tech student in Artificial Intelligence & Data Science at Gati Shakti Vishwavidyalaya",
+    "intro": "I build intelligent systems, turn complex ideas into useful products, and explore where technology meets creativity.",
+    "tagline": "Building systems. Telling stories. Learning in public."
+  },
+  "about": {
+    "log": [
+      { "date": "Present", "message": "Building AI systems and intelligent products" },
+      { "date": "Aug 2026", "message": "Engineering analytics and automation at Siemens" },
+      { "date": "2025", "message": "Building transportation solutions at DMRC" },
+      { "date": "Ongoing", "message": "Exploring filmmaking and creative technology" },
+      { "date": "Ongoing", "message": "Pursuing B.Tech in AI & Data Science at GSV" }
+    ],
+    "summary": "I'm a B.Tech student in Artificial Intelligence & Data Science at Gati Shakti Vishwavidyalaya, building toward a career in AI engineering and intelligent product development.",
+    "approach": "I enjoy working beyond the model itself — where retrieval, evaluation, backend systems, product engineering, automation, and user experience come together.",
+    "interests": [
+      { "title": "AI Systems & RAG", "detail": "retrieval pipelines, document intelligence, evaluation, and grounded generation" },
+      { "title": "Conversational AI", "detail": "intelligent assistants, structured retrieval, memory, and recommendations" },
+      { "title": "AI Product Engineering", "detail": "turning models and workflows into usable software products" },
+      { "title": "Automation & Data", "detail": "Python automation, analytics workflows, validation, and reporting systems" },
+      { "title": "Creative Technology", "detail": "combining engineering with storytelling, filmmaking, design, and digital experiences" }
+    ],
+    "question": "How do we make AI systems genuinely useful — not just impressive in a demo?",
+    "values": "I care about reliable systems, thoughtful architecture, measurable outcomes, and building technology that solves the right problem."
+  },
+  "engineeringPhilosophy": [
+    "The model is only one part of the system.",
+    "Reliable AI products emerge from strong architecture, high-quality retrieval, careful evaluation, useful interfaces, and continuous experimentation.",
+    "I'm most interested in the engineering layer that turns AI capabilities into systems people can actually depend on."
+  ],
+  "stack": [
+    "Python", "Java", "TypeScript", "SQL",
+    "TensorFlow", "Hugging Face", "LangChain", "FAISS",
+    "FastAPI", "React", "Next.js", "Tailwind CSS",
+    "PostgreSQL", "MongoDB", "Docker", "Power BI"
+  ],
+  "technicalSkills": {
+    "Languages": ["Python", "Java", "SQL", "JavaScript", "HTML", "CSS"],
+    "AI / ML / Retrieval": ["RAG", "LLMs", "Transformers", "FAISS", "Sentence Transformers", "Scikit-learn", "LangChain", "Pydantic AI", "Pandas", "NumPy"],
+    "Backend & Data": ["FastAPI", "REST APIs", "PostgreSQL", "Supabase", "MongoDB", "Pydantic", "Uvicorn"],
+    "Frontend & Product": ["React", "Next.js", "Vite", "Tailwind CSS", "Framer Motion"],
+    "Engineering & Tools": ["Git", "GitHub", "Docker", "Power BI", "JSON", "Automation", "Testing & Validation"]
+  },
+  "projects": [
+    {
+      "name": "Spidey Store",
+      "url": "https://github.com/ajiteshchanna/Spidey-Store",
+      "card": { "description": "AI-powered conversational commerce with intelligent product retrieval and recommendations.", "language": "JavaScript", "tags": ["FastAPI", "MongoDB", "Pydantic AI"] },
+      "subtitle": "AI-Powered Conversational Commerce",
+      "description": "An AI-powered shopping experience combining conversational search, structured product retrieval, multi-turn memory, recommendations, and explainable results.",
+      "stack": ["JavaScript", "CSS", "FastAPI", "MongoDB", "Pydantic AI"]
+    },
+    {
+      "name": "SecureDocAI",
+      "url": "https://github.com/ajiteshchanna/SecureDocSLMAI",
+      "card": { "description": "Privacy-first offline document intelligence and evidence-aware question answering.", "language": "Python", "tags": ["RAG", "FAISS", "LLMs"] },
+      "subtitle": "Offline Document Intelligence • RAG",
+      "description": "A privacy-first document intelligence framework exploring offline retrieval, OCR, semantic chunking, FAISS-based search, evaluation, and evidence-aware question answering.",
+      "stack": ["Python", "FAISS", "Transformers", "RAG", "LLMs"]
+    },
+    {
+      "name": "AttendanceIQ",
+      "url": "https://github.com/ajiteshchanna/smart-attendance-system",
+      "card": { "description": "Full-stack attendance management and analytics platform.", "language": "JavaScript", "tags": ["React", "FastAPI", "Supabase"] },
+      "subtitle": "Full-Stack Attendance & Analytics Platform",
+      "description": "A classroom and lab attendance platform with OTP-based verification, session-aware attendance, enrollment controls, analytics dashboards, and CSV export workflows.",
+      "stack": ["FastAPI", "React", "Vite", "Tailwind CSS", "Supabase", "PostgreSQL"]
+    },
+    {
+      "name": "ThyroLensAI",
+      "url": "https://github.com/ajiteshchanna/ThyroLensAI",
+      "card": { "description": "Explainable medical image classification research prototype.", "language": "Jupyter Notebook", "tags": ["TensorFlow", "Grad-CAM", "XAI"] },
+      "subtitle": "Medical Image Classification • Explainable AI",
+      "description": "A research and educational AI decision-support prototype for binary thyroid image classification, combining FibonacciNet, Grad-CAM explainability, image-quality checks, input-similarity screening, probability calibration, and technical reliability assessment.",
+      "stack": ["Python", "FastAPI", "Streamlit", "TensorFlow", "Grad-CAM", "Explainable AI"],
+      "disclaimer": "Research prototype; not clinically validated or intended for standalone diagnosis."
+    }
+  ],
+  "currentlyBuilding": [
+    {
+      "name": "Wrapped IT",
+      "subtitle": "Spotify Wrapped — But Smarter.",
+      "description": "An AI-powered music analyst that goes beyond listening statistics to uncover music personality, listening patterns, recommendations, and narrative insights from Spotify data.",
+      "stack": ["Python", "Gemini API", "Spotify API", "FastAPI"]
+    },
+    {
+      "name": "GeetKaar",
+      "subtitle": "Creative Technology & Music",
+      "description": "A new project exploring the intersection of music, technology, and creative expression."
+    },
+    {
+      "name": "TRCAnalysis",
+      "url": "https://github.com/ajiteshchanna/TRCAnalysis",
+      "subtitle": "Railway Operations • Data Analysis • Intelligent Insights",
+      "description": "A project focused on analyzing Train Running Chart data to derive operational insights, identify patterns, and support more informed railway decision-making."
+    }
+  ],
+  "experience": [
+    {
+      "organization": "Siemens",
+      "role": "Technical Intern, Enterprise Analytics",
+      "location": "Pune, India",
+      "period": "May 2026 — August 2026",
+      "summary": "Worked across Power BI, dashboard engineering, automation, data workflows, and AI-assisted analytics.",
+      "highlights": [
+        "Contributed to migration of legacy Spotfire dashboards to Power BI.",
+        "Implemented custom JSON themes, dynamic navigation, synchronized/cascading slicers, bookmark-driven interactions, and reusable reporting components.",
+        "Designed automation utilities and validation/testing frameworks for repetitive analytics and data-engineering tasks.",
+        "Explored AI and Agentic AI workflows for AI-assisted analytics and engineering processes."
+      ]
+    },
+    {
+      "organization": "Delhi Metro Rail Corporation (DMRC)",
+      "role": "Engineering Intern",
+      "location": "India",
+      "period": "2025",
+      "summary": "Worked within DMRC's IT environment across transportation-focused digital initiatives.",
+      "highlights": [
+        "Developed a Python-based pilot for automating metro trip charting using OOP and algorithmic logic.",
+        "Reduced estimated manual trip-charting effort from approximately 5 hours to around 2 hours for a pilot covering 3 stations and 2 metro trains.",
+        "Contributed to an Indoor Navigation System for Blocks A and B of the DMRC Academy.",
+        "The navigation solution was subsequently deployed at the DMRC Academy and featured in its publication/magazine."
+      ]
+    }
+  ],
+  "leadership": [
+    { "title": "Co-Coordinator — Drama Club, GSV", "detail": "Coordinated and directed stage plays and reel-film activities." },
+    { "title": "Organizing Team — Hult Prize GSV", "detail": "Supported event coordination, logistics, and participant engagement." },
+    { "title": "Semi-Finalist — ET GenAI Hackathon", "detail": "Advanced to the semi-final round of the Economic Times GenAI Hackathon." },
+    { "title": "Indian Air Force Workshop", "detail": "Conducted a Power BI workshop for 40+ Indian Air Force officers, focused on data visualization and analytical dashboard development." }
+  ],
+  "certifications": [
+    { "issuer": "NVIDIA", "title": "Fundamentals of Deep Learning" },
+    { "issuer": "NVIDIA", "title": "Computer Vision for Industrial Inspection (2025)" },
+    { "issuer": "IBM", "title": "AI Fundamentals" },
+    { "issuer": "IBM", "title": "Prompt Engineering for Everyone" },
+    { "issuer": "Coursera", "title": "Supervised Machine Learning" }
+  ],
+  "creative": {
+    "intro": "Engineering is one side of what I do. The other side is storytelling.",
+    "interests": [
+      "Filmmaking & visual storytelling",
+      "Writing & narrative design",
+      "Theatre & performance",
+      "Human-centered AI",
+      "Creative technology & digital experiences"
+    ],
+    "closing": "I like working where technical systems and human stories overlap."
+  },
+  "connect": "I'm always open to conversations around AI engineering, intelligent systems, automation, creative technology, research, and thoughtful product development.",
+  "social": [
+    { "name": "Portfolio", "url": "https://www.ajiteshchanna.dev/" },
+    { "name": "LinkedIn", "url": "https://linkedin.com/in/ajiteshchanna" },
+    { "name": "GitHub", "url": "https://github.com/ajiteshchanna" },
+    { "name": "Email", "url": "mailto:ac.ajiteshchanna@gmail.com" }
+  ],
+  "otherLinks": [
+    { "name": "X", "url": "https://x.com/ajiteshchanna", "verified": false }
+  ]
+}

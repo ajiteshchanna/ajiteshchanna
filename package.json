@@ -1,0 +1,23 @@
+{
+  "name": "github-profile-cards",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Animated contribution-square SVG cards for a GitHub profile README",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "portrait": "node profile/portrait.mjs",
+    "render": "node profile/render.mjs",
+    "validate": "node profile/validate.mjs",
+    "preview": "node profile/preview.mjs",
+    "test": "node --test \"profile/test/*.test.mjs\""
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

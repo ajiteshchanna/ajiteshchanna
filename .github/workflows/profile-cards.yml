@@ -1,0 +1,71 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # 00:00 UTC daily; GitHub may start it late
+  workflow_dispatch:
+  push:
+    branches: [main]
+    # Source and configuration only. Generated files (README.md, profile/cards/,
+    # profile/data/github.json) are deliberately absent.
+    paths:
+      - '.github/workflows/profile-cards.yml'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'profile/*.mjs'
+      - 'profile/src/**'
+      - 'profile/test/**'
+      - 'profile/assets/**'
+      - 'profile/config.json'
+      - 'profile/data/portrait.json'
+
+permissions: {}
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write # to push the regenerated files
+    steps:
+      - name: Check out the latest main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main # a queued run must not build on an outdated commit
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: Install dependencies
+        run: npm ci --ignore-scripts
+
+      - name: Fetch GitHub data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node profile/fetch.mjs --require-token
+
+      - name: Validate the dataset
+        run: node profile/validate.mjs --data
+
+      - name: Render cards and README
+        run: npm run render
+
+      - name: Validate output
+        run: npm run validate
+
+      - name: Test
+        run: npm test
+
+      - name: Commit and push changed generated files
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node profile/publish.mjs

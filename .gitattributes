@@ -1,0 +1,5 @@
+# Keep generated and source files byte-stable across platforms
+*.svg text eol=lf
+*.mjs text eol=lf
+*.ttf binary
+/README.md text eol=lf
