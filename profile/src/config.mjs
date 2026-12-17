@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { CONFIG_PATH } from './paths.mjs';
+import { paletteNames } from './theme.mjs';
 
 export const MIN_LOOP_SECONDS = 10;
 export const MAX_LOOP_SECONDS = 14;
@@ -18,6 +19,9 @@ function isWebUrl(value) {
 export function validateConfig(config) {
   const problems = [];
   const need = (ok, message) => { if (!ok) problems.push(message); };
+
+  need(config?.palette === undefined || paletteNames.includes(config.palette),
+    `palette must be one of: ${paletteNames.join(', ')}`);
 
   const loop = config?.animation?.loopSeconds;
   need(Number.isFinite(loop) && loop >= MIN_LOOP_SECONDS && loop <= MAX_LOOP_SECONDS,

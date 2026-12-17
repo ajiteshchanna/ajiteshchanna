@@ -5,7 +5,7 @@ import { loadConfig } from './config.mjs';
 import { loadData } from './github/dataset.mjs';
 import { CARDS_DIR } from './paths.mjs';
 import { loadPortrait } from './portrait.mjs';
-import { themeNames, themes } from './theme.mjs';
+import { themeNames, themesFor } from './theme.mjs';
 import { validateSvg } from './validate-svg.mjs';
 
 /** Draws every card in every theme without touching the network or the original photo. */
@@ -15,7 +15,7 @@ export async function renderCards(config, { portrait, data, definitions = [...pr
   const outputs = [];
   for (const definition of definitions) {
     for (const themeName of themeNames) {
-      const svg = await definition.draw({ theme: themes[themeName], config, portrait: grid, data: stats }).render();
+      const svg = await definition.draw({ theme: themesFor(config.palette)[themeName], config, portrait: grid, data: stats }).render();
       outputs.push({ file: `${definition.name}-${themeName}.svg`, svg });
     }
   }
