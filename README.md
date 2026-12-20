@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="414" alt="GitHub statistics. Last 12 months: 291 commits, 0 pull requests, 0 issues. Now: 1 star, 24 public repositories. Towers use a logarithmic scale."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="414" alt="Languages by bytes in public non-fork repositories: Python 41.9%, Jupyter Notebook 27.8%, HTML 23.4%, TypeScript 2.8%, JavaScript 2.0%, Other 1.9%."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="414" alt="GitHub statistics. Last 12 months: 300 commits, 0 pull requests, 0 issues. Now: 1 star, 25 public repositories. Towers use a logarithmic scale."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="414" alt="Languages by bytes in public non-fork repositories: Python 42.0%, Jupyter Notebook 27.8%, HTML 23.4%, TypeScript 2.8%, JavaScript 2.0%, Other 1.9%."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution calendar, 14 Dec 2025 to 19 Dec 2026: 307 contributions. Current streak 4 days. Longest streak 8 days, 9 Aug 2026 – 16 Aug 2026."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution calendar, 21 Dec 2025 to 20 Dec 2026: 317 contributions. Current streak 6 days. Longest streak 8 days, 9 Aug 2026 – 16 Aug 2026."></picture>
 </p>
 
 <p align="center">
